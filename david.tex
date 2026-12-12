@@ -1,0 +1,239 @@
+%-------------------------
+% Resume in Latex
+% Author : Aras Gungore
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+    \textbf{\Huge \scshape Lo Hoang Tien Dat - David} \\ \vspace{3pt}
+    \small
+    \faMobile \hspace{.5pt} \href{tel:0332996144}{+84 0332996144}
+    $|$
+    \faAt \hspace{.5pt} \href{mailto:tiendat942003@gmail.com}{tiendat942003@gmail.com}
+    $|$
+    \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/lohoangtiendat-david/}{LinkedIn}
+    $|$
+    \faGithub \hspace{.5pt} \href{https://github.com/dat94-03}{GitHub}
+    $|$
+    \faMapMarker \hspace{.5pt} \href{https://maps.app.goo.gl/LhgbTcdyNC6Y5Lt19}{Hanoi, Vietnam}
+\end{center}
+
+%----------- SUMMARY -----------
+
+\section{Summary}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+      DevOps/Cloud Engineer with 6+ years of experience supporting international customers, delivering AWS multi-account Landing Zones, Kubernetes platforms, and CI/CD automation. Specialized in AWS Control Tower and Organizations governance, Infrastructure as Code (Terraform, AFT, CloudFormation, CDK), GitOps with Argo CD, and embedding enterprise security tooling into DevSecOps pipelines, with a strong focus on operational excellence across monitoring, cost optimization, drift detection, and vulnerability remediation.
+    }}
+  \resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+
+\section{Skills}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+
+        \textbf{Cloud Platform (AWS):}{ Control Tower, Organizations, IAM Identity Center, IAM, VPC, Transit Gateway, Network Firewall, EC2, EC2 Image Builder, S3, RDS, EKS, Lambda, Step Functions, Service Catalog} \\ \vspace{3pt}
+
+        \textbf{Governance \& Security:}{ Service Control Policies, AWS Config, CloudTrail, GuardDuty, Amazon Inspector, Macie, Security Hub, IAM Access Analyzer, SonarQube, Trivy, OWASP ZAP, HashiCorp Vault} \\ \vspace{3pt}
+
+        \textbf{IaC \& CI/CD:}{ Terraform, AFT, Ansible, AWS CDK, CloudFormation, GitHub Actions, GitLab CI, Jenkins, AWS CodePipeline, CodeBuild, Argo CD} \\ \vspace{3pt}
+
+        \textbf{Containers \& Orchestration:}{ Docker, Kubernetes (Amazon EKS), Helm} \\ \vspace{3pt}
+
+        \textbf{Monitoring:}{ Prometheus, Grafana, AWS CloudWatch} \\ \vspace{3pt}
+
+        \textbf{Languages \& Scripting:}{ Python, Bash/Shell, Go, Node.js, YAML/JSON} \\ \vspace{3pt}
+
+        \textbf{Databases:}{ PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, RDS} \\ \vspace{3pt}
+
+        \textbf{Operating Systems:}{ Linux}
+
+    }}
+  \resumeSubHeadingListEnd
+
+%----------- EXPERIENCE -----------
+
+\section{Experience}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {FPT Software}{FPT Tower, Hanoi, Vietnam}
+      {DevOps/Cloud Engineer}{Mar 2025 \textbf{--} Present}
+
+      \resumeProjectHeading
+        {\textbf{Project A:} Enterprise AWS Landing Zone --- 1,000+ Accounts \emph{(Germany Customer)}}{}
+        \resumeItemListStart
+          \resumeItem{Operated an enterprise AWS Landing Zone across 1,000+ accounts, multiple Regions, and both the global AWS and AWS China partitions using AWS Control Tower and Organizations, with standardized OU-aligned account structures.}
+          \resumeItem{Automated end-to-end account provisioning with Control Tower Account Factory for Terraform (AFT) via a three-phase workflow (global baselines, per-account Terraform, Step Functions provisioning hooks), reducing onboarding from days to under an hour and integrating ServiceNow/CMDB registration.}
+          \resumeItem{Enforced organization-wide governance as delegated administrator using SCPs, AWS Config, CloudTrail, GuardDuty, Amazon Inspector, Macie, IAM Access Analyzer, and Security Hub, plus mandatory tagging through tag policies and Config rules for cost allocation and auditability.}
+          \resumeItem{Built GitHub Actions CI/CD for Landing Zone and IaC deployments with multi-region matrix runs, OIDC cross-account role assumption, and automated Terraform/CloudFormation security scanning (Checkov).}
+          \resumeItem{Operated a hub-and-spoke network across dedicated networking, inspection, and egress accounts via AWS Transit Gateway, including a centralized inspection VPC (AWS Network Firewall + Gateway Load Balancer).}
+          \resumeItem{Built an AMI Factory on EC2 Image Builder producing CIS-hardened golden AMIs validated by Amazon Inspector (pre-baked with CrowdStrike Falcon, Splunk Forwarder, and CloudWatch agents), with cross-account/region distribution, lifecycle deprecation, and snapshot cleanup, and enforced an approved-image SCP guardrail requiring \texttt{ami:approved=true} from the Image Factory account.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Project B:} Enterprise AWS Landing Zone --- 100+ Accounts \emph{(France Customer)}}{}
+        \resumeItemListStart
+          \resumeItem{Architected and operated an enterprise AWS Landing Zone across 100+ accounts using AWS Control Tower and Organizations, with OU-aligned structures and Dev/QA/Prod environment separation.}
+          \resumeItem{Enforced governance using SCPs, AWS Config, CloudTrail, GuardDuty, and Security Hub, and automated compliance remediation with EventBridge and Lambda, significantly reducing mean time to remediation for non-compliant resources.}
+          \resumeItem{Automated account provisioning with AFT (onboarding from days to under an hour) and built CI/CD with GitHub Actions and AWS CodePipeline, including Terraform linting and Checkov security scanning.}
+          \resumeItem{Architected a hub-and-spoke network with dedicated networking and egress accounts via AWS Transit Gateway, using AWS IPAM for centralized CIDR management across multi-account VPCs.}
+          \resumeItem{Managed an EC2 Image Builder AMI Factory for CIS-validated golden AMIs with cross-account distribution, integrated IAM Identity Center SSO with least-privilege permission sets, and established service-quota monitoring with alerts at 75\% utilization.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Project C:} CI/CD Governance \& DevSecOps Standardization \emph{(Singapore Customer)}}{}
+        \resumeItemListStart
+          \resumeItem{Developed Jenkins Shared Libraries to standardize CI/CD stages (build, scan, test, deploy) across all pipelines.}
+          \resumeItem{Centralized all Jenkinsfiles into a single governed repository and implemented Jenkins seed jobs to auto-create and manage jobs, eliminating manual job creation on the Jenkins console.}
+          \resumeItem{Ran CI/CD stages in isolated, reproducible Kubernetes pods using podTemplates with golden images.}
+          \resumeItem{Integrated BlackDuck, Coverity, and SonarQube for security and code-quality gates, containerized builds with Docker, and stored artifacts in Nexus Repository Manager.}
+          \resumeItem{Collaborated across teams on GitLab to improve branching-strategy consistency and CI governance on AWS and Amazon EKS.}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+
+\section{Education}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+    \resumeEducationHeading
+      {Hanoi University of Science and Technology (HUST)
+      }{Hanoi, Vietnam}
+      {B.Sc. in Computer Engineering (IT2), SoICT; \textbf{GPA: 3.75/4.00}}{Sep 2021 \textbf{--} Jun 2025}
+      {}{}
+
+    \vspace{-1pt}
+    \small{\item{
+      \hspace{0.15in}\textbf{Academic Achievement Scholarship:} Excellent - Semesters 2024-2, 2025-1, and 2025-2
+    }}
+
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
