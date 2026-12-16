@@ -1,15 +1,25 @@
 %-------------------------
 % Resume in Latex
 % Template : Aras Gungore (MIT)
-% Content  : Lo Hoang Tien Dat (David)
+% Content  : Lỗ Hoàng Tiến Đạt (David)
 %------------------------
+%
+% TYPOGRAPHY -- deliberately narrow, per technical-writing practice:
+%   family  one serif (Latin Modern). No monospace, no math-mode glyphs
+%           in prose; both read as a second typeface in running text.
+%   bold    structural labels only (name, company, project, row labels).
+%           Never inside a sentence that already carries a bold label.
+%   italic  secondary metadata only (role, dates, customer).
+%   caps    small caps for the name and section headings.
+%   size    \Huge name, \large section, \small body. Nothing else.
+%
+% Dashes: none. Ranges read "Sep 2021 to Jun 2025"; what would be an
+% em dash is punctuated with a colon, comma or parentheses instead.
 
 \documentclass[letterpaper,10pt]{article}
 
-\usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
@@ -120,7 +130,11 @@
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+% Project bullets are a nested list, so they take \labelitemii. Article's
+% default for that level is a bold \textendash, which both reads as a dash
+% and is heavier than the text. A plain bullet, with no size command and no
+% math mode, keeps the marker out of the font inventory.
+\renewcommand\labelitemii{\normalfont\textbullet}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
@@ -135,8 +149,8 @@
 %---------- HEADING ----------
 
 \begin{center}
-    \textbf{\Huge \scshape Lo Hoang Tien Dat - David} \\ \vspace{2pt}
-    \small \textit{DevOps \& Platform Engineer} \\ \vspace{3pt}
+    \textbf{\Huge \scshape Lỗ Hoàng Tiến Đạt - David} \\ \vspace{2pt}
+    \small \textit{DevSecOps / Cloud / Platform Engineer} \\ \vspace{3pt}
     \small
     \faMobile \hspace{.5pt} \href{tel:+84332996144}{(+84) 33 299 6144}
     $|$
@@ -157,16 +171,16 @@
   \vspace{2pt}
   \resumeSubHeadingListStart
     \small{\item{
-      DevOps / Cloud engineer from Vietnam. I build automated, secure and reliable cloud
-      infrastructure that lets teams move fast without trading away stability or security in
-      production. Core strengths are AWS, Kubernetes, Infrastructure as Code and CI/CD, with
-      security built into every layer rather than treated as an afterthought. At FPT Software I
-      deliver for international accounts --- enterprise AWS Landing Zones at 1,000+ accounts, an
-      internal developer platform on Backstage, CI/CD governance and DevSecOps, and an AI platform
-      on Amazon Bedrock --- for customers in Japan, Germany and Singapore. I have worked with
-      teams across Germany, France, the US, Japan, Korea, China, Singapore and India, and I am
-      comfortable across the full infrastructure lifecycle: design, implementation, automation,
-      security, operations and continuous improvement.
+      DevSecOps, cloud and platform engineer from Vietnam. I build automated, secure and reliable
+      cloud infrastructure that lets teams move fast without trading away stability or
+      security in production. Core strengths are AWS, Kubernetes, Infrastructure as Code
+      and CI/CD, with security built into every layer rather than treated as an
+      afterthought. At FPT Software I deliver for international enterprise customers: AWS
+      Landing Zones at 1,000+ accounts, an internal developer platform on Backstage, CI/CD
+      governance and DevSecOps, and an AI platform on Amazon Bedrock. I have worked
+      directly with teams in Germany, France, the US, Japan, Korea, China, Singapore and
+      India, and I am comfortable across the full infrastructure lifecycle: design,
+      implementation, automation, security, operations and continuous improvement.
     }}
   \resumeSubHeadingListEnd
 
@@ -187,11 +201,11 @@
         S3, Systems Manager \\ \addlinespace[4pt]
 
       \textbf{Infrastructure as Code} &
-        Terraform (reusable modules, \texttt{terraform test}, tflint), AFT, Ansible \\ \addlinespace[4pt]
+        Terraform (reusable modules, tests, tflint), AFT, CloudFormation, Ansible \\ \addlinespace[4pt]
 
       \textbf{CI/CD} &
         GitHub Actions, Jenkins (shared libraries, seed jobs), GitLab CI,
-        Bitbucket Pipelines, OIDC deployment roles, drift detection \\ \addlinespace[4pt]
+        OIDC deployment roles \\ \addlinespace[4pt]
 
       \textbf{Containers \& Orchestration} &
         Docker, Kubernetes (Amazon EKS), ECS Fargate \\ \addlinespace[4pt]
@@ -215,11 +229,11 @@
         Checkov, Trivy, OPA/Conftest, SonarQube, Veracode, BlackDuck, Coverity \\ \addlinespace[4pt]
 
       \textbf{Monitoring \& Observability} &
-        Amazon CloudWatch (metrics, logs, alarms, dashboards), OpenTelemetry,
-        ServiceNow incident handling \\ \addlinespace[4pt]
+        Amazon CloudWatch (metrics, logs, alarms, dashboards), Prometheus, Grafana,
+        Fluent Bit, OpenTelemetry, ServiceNow incident handling \\ \addlinespace[4pt]
 
       \textbf{Databases} &
-        Aurora PostgreSQL (\texttt{pgvector}), DynamoDB \\ \addlinespace[4pt]
+        Amazon RDS and Aurora \\ \addlinespace[4pt]
 
       \textbf{Languages \& Systems} &
         Python, TypeScript/React, Bash/Shell, SQL, HCL, YAML/JSON, Linux \\
@@ -234,18 +248,18 @@
 
     \resumeSubheading
       {FPT Software}{FPT Tower, Hanoi, Vietnam}
-      {DevOps / Platform Engineer}{Jan 2025 \textbf{--} Present}
+      {DevSecOps / Cloud / Platform Engineer}{Jan 2025 to Present}
       \vspace{2pt}
       \resumeItemListStart
         \resumeItem{Engineer on international accounts. The four projects below are the ones I am proudest of.}
       \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project A:} Internal Developer Platform \emph{(Japan customer --- automotive enterprise)}}{\small\textit{Platform Engineer}}
+        {\textbf{Project A:} Internal Developer Platform \textit{(Japan customer, automotive enterprise)}}{\small\textit{Platform Engineer}}
         \resumeItemListStart
-          \resumeItem{\textbf{Outcome:} a self-service portal that launches an AWS workload in \textbf{about an hour} instead of about a month, with \textbf{{\raise.17ex\hbox{$\scriptstyle\sim$}}30 teams} onboarded so far and \textbf{14} golden-path templates.}
+          \resumeItem{\textbf{Outcome:} a self-service portal that launches an AWS workload in about an hour instead of a month, with around 30 teams onboarded so far and 14 golden-path templates.}
           \resumeItem{Built the platform from scratch on Backstage, hosted on Amazon ECS.}
-          \resumeItem{Authored 14 Scaffolder golden paths, each backed by predefined Terraform, so a team provisions a workload from a form in under ten clicks --- no tickets and no waiting on another department.}
+          \resumeItem{Authored 14 Scaffolder golden paths, each backed by predefined Terraform, so a team provisions a workload from a form in under ten clicks, with no tickets and no waiting on another department.}
           \resumeItem{Event-driven backend on API Gateway, DynamoDB and Lambda.}
           \resumeItem{Vends a dedicated AWS account per request through Landing Zone automation.}
           \resumeItem{Integrated corporate SSO: AWS Managed Microsoft AD, IAM Identity Center, and Cognito federated with Entra ID.}
@@ -256,24 +270,23 @@
         \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project B:} Enterprise AWS Landing Zone \emph{(Germany customer --- chemical manufacturer)}}{\small\textit{Cloud Engineer}}
+        {\textbf{Project B:} Enterprise AWS Landing Zone \textit{(Germany customer, chemical manufacturer)}}{\small\textit{Cloud Engineer}}
         \resumeItemListStart
-          \resumeItem{\textbf{Outcome:} \textbf{1,000+} AWS accounts under governance across \textbf{2} AWS partitions (global and China), with account onboarding cut from days to \textbf{under an hour}.}
+          \resumeItem{\textbf{Outcome:} 1,000+ AWS accounts under governance across 2 AWS partitions (global and China).}
           \resumeItem{Operated the Landing Zone on AWS Control Tower and Organizations with standardized, OU-aligned account structures across multiple Regions.}
-          \resumeItem{Automated account vending with Control Tower Account Factory for Terraform (AFT).}
-          \resumeItem{Three-phase account customisation: global baseline, per-account Terraform, and provisioning hooks.}
+          \resumeItem{Ran incident response for the platform, handling tickets through ServiceNow and driving them to resolution with the customer's teams.}
+          \resumeItem{Ran account vending on Control Tower Account Factory for Terraform (AFT), including the three-phase customisation: global baseline, per-account Terraform, and provisioning hooks.}
           \resumeItem{Enforced organization-wide guardrails as delegated administrator: Service Control Policies, AWS Config, GuardDuty, Amazon Inspector and Macie.}
-          \resumeItem{Handled incident tickets through ServiceNow.}
-          \resumeItem{Built GitHub Actions CI/CD for Landing Zone and IaC deployments with multi-region matrix runs and OIDC cross-account role assumption.}
+          \resumeItem{Maintained and extended the GitHub Actions CI/CD for Landing Zone and IaC deployments, with multi-region matrix runs and OIDC cross-account role assumption.}
           \resumeItem{Operated a hub-and-spoke network over AWS Transit Gateway with a centralized inspection VPC on AWS Network Firewall.}
-          \resumeItem{Ran a golden-AMI factory on EC2 Image Builder producing CIS-hardened images with cross-account distribution, enforced by an approved-image SCP guardrail.}
+          \resumeItem{Designed and built the golden-AMI factory on EC2 Image Builder: CIS-hardened images validated by Amazon Inspector, cross-account distribution, lifecycle deprecation, and an approved-image SCP guardrail.}
           \resumeItem{\textbf{Stack:} Control Tower, AFT, Terraform, GitHub Actions, Transit Gateway, EC2 Image Builder, SCPs, Security Hub, GuardDuty.}
         \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project C:} CI/CD Governance \& DevSecOps Standardization \emph{(Singapore customer)}}{\small\textit{DevOps Engineer}}
+        {\textbf{Project C:} CI/CD Governance \& DevSecOps Standardization \textit{(Singapore customer, banking)}}{\small\textit{DevOps Engineer}}
         \resumeItemListStart
-          \resumeItem{\textbf{Outcome:} \textbf{1} repository governs every CI definition, \textbf{4} standardized stages (build, scan, test, deploy), and \textbf{0} pipelines created by hand in the console.}
+          \resumeItem{\textbf{Outcome:} 1 repository governs every CI definition, 4 standardized stages (build, scan, test, deploy), and 0 pipelines created by hand in the console.}
           \resumeItem{Developed Jenkins Shared Libraries to standardize build, scan, test and deploy across all pipelines.}
           \resumeItem{Centralized every Jenkinsfile into a single governed repository.}
           \resumeItem{Implemented Jenkins seed jobs that create and manage jobs automatically, eliminating manual job creation on the console.}
@@ -286,14 +299,14 @@
         \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project D:} AI Platform for M\&A on AWS \emph{(German energy customer)}}{\small\textit{DevOps / Cloud Engineer}}
+        {\textbf{Project D:} AI Platform for M\&A on AWS \textit{(Germany customer, energy)}}{\small\textit{DevOps / Cloud Engineer}}
         \resumeItemListStart
-          \resumeItem{\textbf{Outcome:} \textbf{6} Terraform stacks build the whole account layer by layer, with \textbf{0} resources created by hand in the console. Built the AWS layer of an AI platform for an M\&A team: Claude on Amazon Bedrock, an MCP tool gateway with Entra ID login, deal documents and a precedent database, all as code inside the customer's landing zone.}
-          \resumeItem{Terraform platform of 6 layered stacks and 14 reusable modules, with contracts between layers published in SSM Parameter Store.}
-          \resumeItem{GitHub Actions CI/CD: plan on every pull request, deploy on merge, nightly drift check, and OIDC roles per account --- no long-lived AWS keys.}
+          \resumeItem{\textbf{Outcome:} Terraform stacks build the whole account layer by layer, with 0 resources created by hand in the console. Built the AWS layer of an AI platform for an M\&A team: Claude on Amazon Bedrock, an MCP tool gateway with Entra ID login, deal documents and a precedent database, all as code inside the customer's landing zone.}
+          \resumeItem{Terraform platform of 6 layered stacks and reusable modules, with contracts between layers published in SSM Parameter Store.}
+          \resumeItem{GitHub Actions CI/CD: plan on every pull request, deploy on merge, nightly drift check, and OIDC roles per account, with no long-lived AWS keys.}
           \resumeItem{Policy and quality gates in CI: tflint, Trivy, OPA/Conftest policies and 60 Terraform tests.}
           \resumeItem{Security baseline: KMS keys per data class, Secrets Manager, strict security groups, and EU-only model access.}
-          \resumeItem{Amazon Bedrock: Knowledge Base on Aurora \texttt{pgvector}, guardrails, and invocation logging to an audit bucket.}
+          \resumeItem{Amazon Bedrock: Knowledge Base on Aurora pgvector, guardrails, and invocation logging to an audit bucket.}
           \resumeItem{Bedrock AgentCore Gateway as the single MCP entry point, with Entra ID tokens validated and the caller logged per call.}
           \resumeItem{MCP servers on ECS Fargate behind an internal ALB with a private certificate and private DNS.}
           \resumeItem{Audit and observability: CloudTrail data events, gateway logs to S3, alarms and a usage dashboard.}
@@ -311,13 +324,13 @@
     \resumeEducationHeading
       {Hanoi University of Science and Technology (HUST)
       }{Hanoi, Vietnam}
-      {B.Eng. in Computer Engineering (IT2), K66 --- SoICT}{Sep 2021 \textbf{--} Jun 2025}
-      {\textbf{CPA: 3.75/4.00} --- Excellent Graduate}{}
+      {B.Eng. in Computer Engineering (IT2), K66, SoICT}{Sep 2021 to Jun 2025}
+      {CPA: 3.75/4.00, Excellent Graduate}{}
 
     \vspace{-1pt}
     \resumeItemListStart
-      \resumeItem{\textbf{Excellent Graduate} --- graduation medal awarded by HUST, 2025.}
-      \resumeItem{\textbf{Academic Achievement Scholarship}, grade Excellent --- 3 times (2023--24 S2, 2024--25 S1, 2024--25 S2).}
+      \resumeItem{\textbf{Excellent Graduate:} graduation medal awarded by HUST, 2025.}
+      \resumeItem{\textbf{Academic Achievement Scholarship:} grade Excellent, 3 times (2023-24 S2, 2024-25 S1, 2024-25 S2).}
     \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -329,11 +342,11 @@
   \resumeSubHeadingListStart
     \small{\item{
 
-        \textbf{AWS Certified Solutions Architect --- Professional:}{ SAP-C03} \\ \vspace{3pt}
+        \textbf{AWS Certified Solutions Architect Professional:}{ SAP-C03} \\ \vspace{3pt}
 
-        \textbf{AWS Certified Solutions Architect --- Associate:}{ SAA-C03} \\ \vspace{3pt}
+        \textbf{AWS Certified Solutions Architect Associate:}{ SAA-C03} \\ \vspace{3pt}
 
-        \textbf{ETS TOEIC:}{ 920/990 --- Listening 495, Reading 425} \\ \vspace{3pt}
+        \textbf{ETS TOEIC:}{ 920/990 (Listening 495, Reading 425)} \\ \vspace{3pt}
 
         \textbf{Languages:}{ English (professional working proficiency)}
 
