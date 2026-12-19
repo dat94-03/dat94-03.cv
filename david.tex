@@ -256,7 +256,7 @@
       \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project A:} Internal Developer Platform \textit{(Japan customer, automotive enterprise)}}{\small\textit{Platform Engineer}}
+        {\textbf{Project A:} Internal Developer Platform \textit{(Nissan Motor Co., Ltd $\cdot$ automotive $\cdot$ Japan)}}{\small\textit{Platform Engineer}}
         \resumeItemListStart
           \resumeItem{\textbf{Outcome:} a self-service portal that launches an AWS workload in about an hour instead of a month, with around 30 teams onboarded so far and 14 golden-path templates.}
           \resumeItem{Built the platform from scratch on Backstage, hosted on Amazon ECS.}
@@ -271,7 +271,7 @@
         \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project B:} Enterprise AWS Landing Zone \textit{(Germany customer, chemical manufacturer)}}{\small\textit{Cloud Engineer}}
+        {\textbf{Project B:} Enterprise AWS Landing Zone \textit{(Covestro AG $\cdot$ chemical manufacturing $\cdot$ Germany)}}{\small\textit{Cloud Engineer}}
         \resumeItemListStart
           \resumeItem{\textbf{Outcome:} 1,000+ AWS accounts under governance across 2 AWS partitions (global and China).}
           \resumeItem{Operated the Landing Zone on AWS Control Tower and Organizations with standardized, OU-aligned account structures across multiple Regions.}
@@ -285,22 +285,7 @@
         \resumeItemListEnd
 
       \resumeProjectHeading
-        {\textbf{Project C:} CI/CD Governance \& DevSecOps Standardization \textit{(Singapore customer, banking)}}{\small\textit{DevOps Engineer}}
-        \resumeItemListStart
-          \resumeItem{\textbf{Outcome:} 1 repository governs every CI definition, 4 standardized stages (build, scan, test, deploy), and 0 pipelines created by hand in the console.}
-          \resumeItem{Developed Jenkins Shared Libraries to standardize build, scan, test and deploy across all pipelines.}
-          \resumeItem{Centralized every Jenkinsfile into a single governed repository.}
-          \resumeItem{Implemented Jenkins seed jobs that create and manage jobs automatically, eliminating manual job creation on the console.}
-          \resumeItem{Ran every CI/CD stage in an isolated, reproducible Kubernetes pod using podTemplates built from golden images.}
-          \resumeItem{Integrated BlackDuck, Coverity and SonarQube as security and code-quality gates.}
-          \resumeItem{Containerized build and deploy with Docker and stored artifacts in Nexus Repository Manager.}
-          \resumeItem{Collaborated across teams on GitLab to improve branching-strategy consistency and CI governance.}
-          \resumeItem{Worked across AWS and Amazon EKS for reliability and scaling.}
-          \resumeItem{\textbf{Stack:} Jenkins, GitLab, Docker, Kubernetes, Terraform, Ansible, Nexus, SonarQube, Coverity.}
-        \resumeItemListEnd
-
-      \resumeProjectHeading
-        {\textbf{Project D:} AI Platform for M\&A on AWS \textit{(Germany customer, energy)}}{\small\textit{DevOps / Cloud Engineer}}
+        {\textbf{Project C:} AI Platform for M\&A on AWS \textit{(RWE AG $\cdot$ energy $\cdot$ Germany)}}{\small\textit{DevOps / Cloud Engineer}}
         \resumeItemListStart
           \resumeItem{\textbf{Outcome:} Terraform stacks build the whole account layer by layer, with 0 resources created by hand in the console. Built the AWS layer of an AI platform for an M\&A team: Claude on Amazon Bedrock, an MCP tool gateway with Entra ID login, deal documents and a precedent database, all as code inside the customer's landing zone.}
           \resumeItem{Terraform platform of 6 layered stacks and reusable modules, with contracts between layers published in SSM Parameter Store.}
@@ -312,6 +297,21 @@
           \resumeItem{MCP servers on ECS Fargate behind an internal ALB with a private certificate and private DNS.}
           \resumeItem{Audit and observability: CloudTrail data events, gateway logs to S3, alarms and a usage dashboard.}
           \resumeItem{\textbf{Stack:} AWS, Terraform, GitHub Actions, Bedrock, AgentCore, ECS Fargate, Aurora PostgreSQL, Lambda, KMS, CloudWatch, OPA, Entra ID.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Project D:} CI/CD Governance \& DevSecOps Standardization \textit{(IAG $\cdot$ insurance $\cdot$ Australia)}}{\small\textit{DevOps Engineer}}
+        \resumeItemListStart
+          \resumeItem{\textbf{Outcome:} 1 repository governs every CI definition, 4 standardized stages (build, scan, test, deploy), and 0 pipelines created by hand in the console.}
+          \resumeItem{Developed Jenkins Shared Libraries to standardize build, scan, test and deploy across all pipelines.}
+          \resumeItem{Centralized every Jenkinsfile into a single governed repository.}
+          \resumeItem{Implemented Jenkins seed jobs that create and manage jobs automatically, eliminating manual job creation on the console.}
+          \resumeItem{Ran every CI/CD stage in an isolated, reproducible Kubernetes pod using podTemplates built from golden images.}
+          \resumeItem{Integrated BlackDuck, Coverity and SonarQube as security and code-quality gates.}
+          \resumeItem{Containerized build and deploy with Docker and stored artifacts in Nexus Repository Manager.}
+          \resumeItem{Collaborated across teams on GitLab to improve branching-strategy consistency and CI governance.}
+          \resumeItem{Worked across AWS and Amazon EKS for reliability and scaling.}
+          \resumeItem{\textbf{Stack:} Jenkins, GitLab, Docker, Kubernetes, Terraform, Ansible, Nexus, SonarQube, Coverity.}
         \resumeItemListEnd
 
   \resumeSubHeadingListEnd
