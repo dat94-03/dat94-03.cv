@@ -2,6 +2,8 @@
 
 My curriculum vitae (CV) written using LaTeX. In my CV, you may find my contact information, websites, education, experience, achievements, projects, and skills.
 
+**Live:** https://dat94-03.github.io/dat94-03.cv/
+
 Content is kept in step with my portfolio: https://dat94-03.github.io/portfolio/
 
 `david.tex` is the CV and `david.pdf` is the build output. The layout started
@@ -24,3 +26,14 @@ pdflatex david.tex
 ```
 
 Either way the output is `david.pdf`.
+
+## Hosting
+
+`index.html` is a one-page wrapper around `david.pdf` — download button, an
+embedded viewer on desktop, links out to the portfolio and socials. There is
+no build step, so `.github/workflows/deploy.yml` uploads the repository root
+to GitHub Pages on every push to `main`.
+
+Set **Settings → Pages → Source = "GitHub Actions"** once, then
+`david.pdf` is served at a stable URL and the page updates whenever the PDF is
+rebuilt and committed.
