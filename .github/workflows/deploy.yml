@@ -36,13 +36,16 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # Needs Pages switched on for the repo first: Settings -> Pages ->
+      # Source = "GitHub Actions". Until then this step fails with
+      # "Get Pages site failed ... Not Found".
+      #
+      # configure-pages has an `enablement: true` option that is meant to do
+      # that for you, but the workflow GITHUB_TOKEN cannot create a Pages
+      # site — it returns "Resource not accessible by integration" — so the
+      # first switch-on has to be done by hand or with an admin-scoped PAT.
       - name: Configure Pages
         uses: actions/configure-pages@v6
-        with:
-          # Turns Pages on for the repo and sets the source to GitHub
-          # Actions, so this needs no one-time click in Settings. Without it
-          # the first run fails with "Get Pages site failed ... Not Found".
-          enablement: true
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v5
