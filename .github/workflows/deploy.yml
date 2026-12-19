@@ -1,6 +1,6 @@
 name: Deploy CV to GitHub Pages
 
-# Publishes index.html and david.pdf to https://tiendatdev94.github.io/tiendatdev94.cv/
+# Publishes index.html and david.pdf to https://tiendatdev94.github.io/cv/
 # The PDF is committed, so there is nothing to build — the repository root is
 # uploaded as-is.
 #

@@ -1,8 +1,8 @@
-# tiendatdev94-CV
+# cv
 
 My curriculum vitae (CV) written using LaTeX. In my CV, you may find my contact information, websites, education, experience, achievements, projects, and skills.
 
-**Live:** https://tiendatdev94.github.io/tiendatdev94.cv/
+**Live:** https://tiendatdev94.github.io/cv/
 
 Content is kept in step with my portfolio: https://tiendatdev94.github.io/portfolio/
 
