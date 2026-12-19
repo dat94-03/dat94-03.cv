@@ -34,6 +34,7 @@ embedded viewer on desktop, links out to the portfolio and socials. There is
 no build step, so `.github/workflows/deploy.yml` uploads the repository root
 to GitHub Pages on every push to `main`.
 
-Set **Settings → Pages → Source = "GitHub Actions"** once, then
+The workflow enables Pages itself (`enablement: true`), so there is no one-time
+click in Settings. Once the first run succeeds,
 `david.pdf` is served at a stable URL and the page updates whenever the PDF is
 rebuilt and committed.
