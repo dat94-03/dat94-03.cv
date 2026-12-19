@@ -29,10 +29,10 @@ Either way the output is `david.pdf`.
 
 ## Hosting
 
-`index.html` is a one-page wrapper around `david.pdf` — download button, an
-embedded viewer on desktop, links out to the portfolio and socials. There is
-no build step, so `.github/workflows/deploy.yml` uploads the repository root
-to GitHub Pages on every push to `main`.
+`index.html` is a deliberately bare wrapper around `david.pdf`: two buttons and
+the CV filling the rest of the window. There is no build step, so
+`.github/workflows/deploy.yml` uploads the repository root to GitHub Pages on
+every push to `main`.
 
 One-time setup: **Settings → Pages → Source = "GitHub Actions"**. This cannot
 be done from the workflow — `configure-pages` has an `enablement: true` option
