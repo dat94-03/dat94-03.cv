@@ -1,6 +1,6 @@
 name: Deploy CV to GitHub Pages
 
-# Publishes index.html and david.pdf to https://tiendatdev94.github.io/dat94-03.cv/
+# Publishes index.html and david.pdf to https://tiendatdev94.github.io/tiendatdev94.cv/
 # The PDF is committed, so there is nothing to build — the repository root is
 # uploaded as-is.
 #
@@ -46,6 +46,17 @@ jobs:
       # first switch-on has to be done by hand or with an admin-scoped PAT.
       - name: Configure Pages
         uses: actions/configure-pages@v6
+
+      # Small screens get the CV as images rather than an embedded PDF, since
+      # Android Chrome will not render a PDF in an iframe. Rendering here
+      # rather than committing the JPEGs keeps them from going stale against
+      # david.pdf: 110 dpi is ~935px wide, plenty for a phone at 2-3x DPR.
+      - name: Render page images for small screens
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          pdftoppm -jpeg -jpegopt quality=86 -r 110 david.pdf page
+          ls -la page-*.jpg
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v5

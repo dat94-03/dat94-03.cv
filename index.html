@@ -47,13 +47,21 @@
   }
   .viewer iframe{display:block; width:100%; height:100%; border:0}
 
-  /* Mobile browsers mostly refuse to render a PDF in an iframe — they paint
-     a blank box or silently offer a download — so there the buttons are the
-     page, centred rather than stuck at the top. */
+  /* Mobile browsers mostly refuse to render a PDF in an iframe — Android
+     Chrome paints a blank box or offers a download. So small screens get the
+     pages as images instead: they scroll and pinch-zoom natively, need no
+     plugin and no JavaScript. The images are rendered from david.pdf by the
+     deploy workflow, so they cannot fall out of step with it. */
+  .pages{display:none}
   @media (max-width:859px), (hover:none){
     .viewer{display:none}
-    body{justify-content:center}
-    .bar{flex-wrap:wrap; padding:24px}
+    .bar{flex-wrap:wrap}
+    .pages{display:block; margin:0 10px 16px}
+    .pages img{
+      display:block; width:100%; height:auto; background:#fff;
+      border:1px solid var(--line); border-radius:8px;
+    }
+    .pages img + img{margin-top:12px}
   }
 </style>
 </head>
@@ -72,6 +80,14 @@
 
   <div class="viewer">
     <iframe src="david.pdf#toolbar=1&navpanes=0&view=FitH" title="CV of Lỗ Hoàng Tiến Đạt (David)"></iframe>
+  </div>
+
+  <div class="pages">
+    <!-- Both lazy on purpose: an eager image is fetched even inside a
+         display:none container, so desktop would download half a megabyte
+         it never shows. -->
+    <img src="page-1.jpg" alt="CV page 1 of 2" width="935" height="1210" loading="lazy">
+    <img src="page-2.jpg" alt="CV page 2 of 2" width="935" height="1210" loading="lazy">
   </div>
 
 </body>

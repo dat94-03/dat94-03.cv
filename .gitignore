@@ -2,3 +2,7 @@
 *.log
 *.out
 *.xdv
+
+# Rendered from david.pdf by the deploy workflow, not committed.
+page-*.jpg
+page-*.png

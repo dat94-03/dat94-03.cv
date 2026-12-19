@@ -2,7 +2,7 @@
 
 My curriculum vitae (CV) written using LaTeX. In my CV, you may find my contact information, websites, education, experience, achievements, projects, and skills.
 
-**Live:** https://tiendatdev94.github.io/dat94-03.cv/
+**Live:** https://tiendatdev94.github.io/tiendatdev94.cv/
 
 Content is kept in step with my portfolio: https://tiendatdev94.github.io/portfolio/
 
@@ -30,9 +30,13 @@ Either way the output is `david.pdf`.
 ## Hosting
 
 `index.html` is a deliberately bare wrapper around `david.pdf`: two buttons and
-the CV filling the rest of the window. There is no build step, so
-`.github/workflows/deploy.yml` uploads the repository root to GitHub Pages on
-every push to `main`.
+the CV filling the rest of the window.
+
+Small screens get the pages as images instead of the embedded PDF, because
+Android Chrome will not render a PDF in an iframe. The workflow renders
+`page-1.jpg` / `page-2.jpg` from `david.pdf` with `pdftoppm` at deploy time
+rather than committing them, so they cannot fall out of step with the PDF —
+which is also why they are in `.gitignore`.
 
 One-time setup: **Settings → Pages → Source = "GitHub Actions"**. This cannot
 be done from the workflow — `configure-pages` has an `enablement: true` option
